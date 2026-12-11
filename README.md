@@ -3,7 +3,7 @@
 A fully responsive, data-driven blog homepage built from scratch using Vanilla JavaScript. This project focuses on DOM manipulation, array methods, and state management without the use of frameworks.
 
 ## Live Demo
-[View the live blog here](https://markocira42-cmd.github.io/elevvo-blog/)
+[View the live blog here](https://markocira.github.io/elevvo-blog/)
 
 ## Key Features
 - **Dynamic Rendering:** Blog posts are stored in an array of objects and rendered to the DOM dynamically using `document.createElement()` (preventing XSS vulnerabilities).
