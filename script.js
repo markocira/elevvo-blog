@@ -130,7 +130,7 @@ const renderPosts = (posts) => {
 
 const createMessage = (message) => {
   const p = document.createElement('p');
-  p.textContent = message;
+  p.textContent = `${message} matching "${searchInput.value}"`;
   blogGrid.appendChild(p);
 };
 
@@ -201,7 +201,7 @@ searchInput.addEventListener('input', (e) => {
   unHighlightAllFilters();
 
   if (searchResults(inputValue).length === 0) {
-    createMessage('No results found');
+    createMessage('No Posts found');
   } else if (inputValue === '') {
     renderPosts(blogPosts.slice(0, 3));
   }
